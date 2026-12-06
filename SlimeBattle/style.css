@@ -1,0 +1,76 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+  background-color: #0e1017;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  gap: 14px;
+}
+
+#gameCanvas {
+  background-color: #181c28;
+  border: 3px solid #475569;
+  border-radius: 10px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.65);
+}
+
+.controls {
+  display: flex;
+  gap: 12px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #facc15;
+  color: #111827;
+  transition: transform 0.12s, background-color 0.15s;
+}
+
+button:hover {
+  background-color: #fde047;
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+/* Bộ chọn đấu sĩ */
+.controls { flex-wrap: wrap; justify-content: center; }
+#gameCanvas { max-width: 100%; height: auto; }
+button:disabled { opacity: .45; cursor: not-allowed; transform: none; }
+#fighterDialog { position: fixed; inset: 0; margin: auto; width: min(520px, 92vw); max-height: 90vh; overflow: auto; padding: 26px; border: 1px solid #64748b; border-radius: 16px; background: #181c28; color: #fff; box-shadow: 0 20px 80px #0009; }
+#fighterDialog::backdrop { background: #000a; }
+#fighterForm { display: grid; gap: 18px; }
+#fighterForm p { color: #cbd5e1; }
+.fighter-select-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.fighter-select-grid label { display: grid; gap: 8px; font-weight: 600; }
+.fighter-select-grid select { width: 100%; padding: 12px 8px; color: #fff; background: #232b42; border: 1px solid #64748b; border-radius: 8px; font-size: 16px; }
+.fighter-actions { display: flex; justify-content: flex-end; gap: 10px; flex-wrap: wrap; }
+#btnCancelFighters { background: #475569; color: #fff; }
+#fighterForm #fighterError { color: #fca5a5; }
+@media (max-width: 420px) { .fighter-select-grid { grid-template-columns: 1fr; } }
+#loadStatus { color:#a7f3d0; font-size:14px; }
+#loadErrors { max-width:95vw; white-space:pre-wrap; color:#fca5a5; font-size:13px; }
+.fighter-tools {display:flex;gap:8px;flex-wrap:wrap;}
+.fighter-tools input {flex:1;min-width:130px;padding:10px;background:#232b42;color:white;border:1px solid #64748b;border-radius:8px;}
+
+.visual-tools {display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:16px;padding:8px 14px;background:#181c28;border:1px solid #334155;border-radius:10px;font-size:13px;color:#cbd5e1;}
+.visual-tools label {display:flex;gap:8px;align-items:center;}
+.visual-tools select {background:#232b42;color:#fff;border:1px solid #64748b;border-radius:6px;padding:6px;}
+#entityCount {color:#a7f3d0;font-variant-numeric:tabular-nums;}
+
+body{padding:12px;gap:9px;background:radial-gradient(ellipse at top,#253b36,#0a151a 75%)} header{text-align:center}header h1{font-size:30px;letter-spacing:4px;color:#f2f7e8}header em{font-style:normal;color:#a3e635}header small{font-size:12px;color:#9ca3af;letter-spacing:0}header p{font-size:12px;color:#a3b9b3}button{background:#b8e77d}button:hover{background:#d9f99d}#gameCanvas{max-height:70vh;object-fit:contain;width:auto}#environmentInfo{color:#d9f99d}
